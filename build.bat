@@ -16,7 +16,7 @@ echo.
 echo [2/3] Compiling C and assembly...
 
 riscv-none-elf-gcc ^
-    -march=rv32im ^
+    -march=rv32i ^
     -mabi=ilp32 ^
     -ffreestanding ^
     -Iinclude ^
@@ -25,7 +25,7 @@ riscv-none-elf-gcc ^
 if errorlevel 1 goto error
 
 riscv-none-elf-gcc ^
-    -march=rv32im ^
+    -march=rv32i ^
     -mabi=ilp32 ^
     -ffreestanding ^
     -Iinclude ^
@@ -34,7 +34,7 @@ riscv-none-elf-gcc ^
 if errorlevel 1 goto error
 
 riscv-none-elf-gcc ^
-    -march=rv32im ^
+    -march=rv32i ^
     -mabi=ilp32 ^
     -nostdlib ^
     -T linker.ld ^
