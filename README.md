@@ -5,7 +5,7 @@ NOTE: To compile correctly, you must first install the [xPack GNU RISC-V Embedde
 
 ## Steps for compilation
 
-1. Write your C code in "main.c". Note it only supports <stdint.h>, <stddef.h>, <stdbool.h>, <stdarg.h>, <limits.h>, and <float.h>, including a custom <stdio.h> that writes to VGA memory.
+1. Write your C code in "main.c". or if you want to code in assembly, write it in "start.s". Note it only supports <stdint.h>, <stddef.h>, <stdbool.h>, <stdarg.h>, <limits.h>, and <float.h>, including a custom <stdio.h> that writes to VGA memory.
 2. Execute build.bat.
 3. Copy the contents from instructions.txt to [vm.oscat.rbx/assembler on CatWeb.](https://www.roblox.com/games/start?placeId=16855862021&launchData=vm.oscat.rbx/assembler)
 4. Click the "Assemble" button and watch your program execute.
