@@ -14,7 +14,7 @@ You can also modify build.bat to your project needs.
 
 ## Documentation
 
-Refer to https://github.com/nathanlists/catweb-risc-v-c-sdk/blob/main/docs/general.md
+Refer to [general.md](https://github.com/nathanlists/catweb-risc-v-c-sdk/blob/main/docs/general.md)
 
 ## Bonus for debugging
 
