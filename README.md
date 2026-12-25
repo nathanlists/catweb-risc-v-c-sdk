@@ -12,6 +12,10 @@ NOTE: To compile correctly, you must first install the [xPack GNU RISC-V Embedde
 
 You can also modify build.bat to your project needs.
 
+## Documentation
+
+Refer to https://github.com/nathanlists/catweb-risc-v-c-sdk/blob/main/docs/general.md
+
 ## Bonus for debugging
 
 Use [CPUlator](https://cpulator.01xz.net/?sys=rv32) and load the .elf file to compare side by side.
